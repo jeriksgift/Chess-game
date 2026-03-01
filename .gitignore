@@ -1,0 +1,81 @@
+# =========================
+# Unity Generated Folders
+# =========================
+[Ll]ibrary/
+[Tt]emp/
+[Oo]bj/
+[Bb]uild/
+[Bb]uilds/
+[Ll]ogs/
+UserSettings/
+MemoryCaptures/
+Recordings/
+
+# =========================
+# Unity Cache
+# =========================
+Library/
+Temp/
+Obj/
+
+# =========================
+# Visual Studio / Rider
+# =========================
+.vs/
+.idea/
+*.csproj
+*.unityproj
+*.sln
+*.suo
+*.user
+*.userprefs
+*.pidb
+*.booproj
+*.svd
+
+# =========================
+# OS Files
+# =========================
+.DS_Store
+Thumbs.db
+
+# =========================
+# Unity Crash Reports
+# =========================
+sysinfo.txt
+crashlytics-build.properties
+
+# =========================
+# Build Files
+# =========================
+*.apk
+*.aab
+*.unitypackage
+*.app
+*.exe
+
+# =========================
+# Addressables
+# =========================
+ServerData/
+
+# =========================
+# Generated Lighting
+# =========================
+LightingData.asset
+
+# =========================
+# Rider
+# =========================
+.idea/
+
+# =========================
+# Gradle
+# =========================
+.gradle/
+
+# =========================
+# Android
+# =========================
+*.keystore
+*.jks
